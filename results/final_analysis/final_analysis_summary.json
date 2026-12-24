@@ -1,0 +1,329 @@
+{
+  "evaluation_id": "independent_evaluation_v1",
+  "images": 1994,
+  "selection": "balanced",
+  "alpha": 0.05,
+  "confidence_interval": "95% Student t for each mean",
+  "holm_family": "three filter pairs within one metric and noise condition",
+  "significant_friedman": 20,
+  "significant_wilcoxon_holm": 60,
+  "win_shares": [
+    {
+      "noise_type": "gaussian",
+      "noise_level": 5.0,
+      "metric": "psnr_db",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.0,
+      "gaussian": 0.006519558676028084,
+      "median": 0.0,
+      "bilateral": 0.993480441323972
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 5.0,
+      "metric": "ssim",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.0,
+      "gaussian": 0.05315947843530592,
+      "median": 0.0005015045135406219,
+      "bilateral": 0.9463390170511534
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 10.0,
+      "metric": "psnr_db",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.0,
+      "gaussian": 0.019558676028084254,
+      "median": 0.0,
+      "bilateral": 0.9804413239719157
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 10.0,
+      "metric": "ssim",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.0,
+      "gaussian": 0.03610832497492478,
+      "median": 0.0005015045135406219,
+      "bilateral": 0.9633901705115346
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 20.0,
+      "metric": "psnr_db",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.0,
+      "gaussian": 0.11785356068204614,
+      "median": 0.0005015045135406219,
+      "bilateral": 0.8816449348044132
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 20.0,
+      "metric": "ssim",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.0,
+      "gaussian": 0.26278836509528586,
+      "median": 0.0015045135406218655,
+      "bilateral": 0.7357071213640923
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 30.0,
+      "metric": "psnr_db",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.0,
+      "gaussian": 0.0687061183550652,
+      "median": 0.0010030090270812437,
+      "bilateral": 0.9302908726178536
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 30.0,
+      "metric": "ssim",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.004012036108324975,
+      "gaussian": 0.16098294884653963,
+      "median": 0.0010030090270812437,
+      "bilateral": 0.8340020060180542
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 50.0,
+      "metric": "psnr_db",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.0,
+      "gaussian": 0.41173520561685056,
+      "median": 0.020561685055165497,
+      "bilateral": 0.567703109327984
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 50.0,
+      "metric": "ssim",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.004012036108324975,
+      "gaussian": 0.7096288866599799,
+      "median": 0.004513540621865597,
+      "bilateral": 0.2818455366098295
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.01,
+      "metric": "psnr_db",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.058174523570712136,
+      "gaussian": 0.1283851554663992,
+      "median": 0.79839518555667,
+      "bilateral": 0.015045135406218655
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.01,
+      "metric": "ssim",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.18455366098294884,
+      "gaussian": 0.029087261785356068,
+      "median": 0.7848545636910732,
+      "bilateral": 0.0015045135406218655
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.03,
+      "metric": "psnr_db",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.003510531594784353,
+      "gaussian": 0.0020060180541624875,
+      "median": 0.9839518555667001,
+      "bilateral": 0.01053159478435306
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.03,
+      "metric": "ssim",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.02657973921765296,
+      "gaussian": 0.0,
+      "median": 0.973420260782347,
+      "bilateral": 0.0
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.05,
+      "metric": "psnr_db",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.0,
+      "gaussian": 0.0010030090270812437,
+      "median": 0.9964894684052157,
+      "bilateral": 0.0025075225677031092
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.05,
+      "metric": "ssim",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.007522567703109328,
+      "gaussian": 0.0,
+      "median": 0.9924774322968907,
+      "bilateral": 0.0
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.1,
+      "metric": "psnr_db",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.0,
+      "gaussian": 0.0,
+      "median": 1.0,
+      "bilateral": 0.0
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.1,
+      "metric": "ssim",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.0025075225677031092,
+      "gaussian": 0.0,
+      "median": 0.9974924774322969,
+      "bilateral": 0.0
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.2,
+      "metric": "psnr_db",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.0,
+      "gaussian": 0.0,
+      "median": 1.0,
+      "bilateral": 0.0
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.2,
+      "metric": "ssim",
+      "sample_count": 1994,
+      "ties": 0,
+      "noisy": 0.0,
+      "gaussian": 0.0,
+      "median": 1.0,
+      "bilateral": 0.0
+    }
+  ],
+  "edge_sample": {
+    "per_class": 10,
+    "images": 210,
+    "base_seed": 42,
+    "repetition_index": 0,
+    "sampling": "lowest noise_seed(42, image_id, edge_sample, 0) per class"
+  },
+  "edge_summary": [
+    {
+      "noise_type": "gaussian",
+      "noise_level": 20.0,
+      "filter_name": "bilateral",
+      "images": 210,
+      "defined_correlations": 210,
+      "mean_correlation": 0.9123743363197891,
+      "mean_mae": 27.318848461179247
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 20.0,
+      "filter_name": "gaussian",
+      "images": 210,
+      "defined_correlations": 210,
+      "mean_correlation": 0.8618892169168761,
+      "mean_mae": 36.72780856764988
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 20.0,
+      "filter_name": "median",
+      "images": 210,
+      "defined_correlations": 210,
+      "mean_correlation": 0.8530928711223591,
+      "mean_mae": 32.53698712372399
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 20.0,
+      "filter_name": "noisy",
+      "images": 210,
+      "defined_correlations": 210,
+      "mean_correlation": 0.8465564334405948,
+      "mean_mae": 38.77598768764476
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.05,
+      "filter_name": "bilateral",
+      "images": 210,
+      "defined_correlations": 210,
+      "mean_correlation": 0.5039028923347781,
+      "mean_mae": 57.68943836875781
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.05,
+      "filter_name": "gaussian",
+      "images": 210,
+      "defined_correlations": 210,
+      "mean_correlation": 0.7160523465428456,
+      "mean_mae": 45.85000745334004
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.05,
+      "filter_name": "median",
+      "images": 210,
+      "defined_correlations": 210,
+      "mean_correlation": 0.9276033480357624,
+      "mean_mae": 23.374837693727134
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.05,
+      "filter_name": "noisy",
+      "images": 210,
+      "defined_correlations": 210,
+      "mean_correlation": 0.5357828276231873,
+      "mean_mae": 60.78951310688753
+    }
+  ],
+  "examples": {
+    "harbor": "harbor25.tif",
+    "forest": "forest41.tif"
+  },
+  "figures": [
+    "01_gaussian_class_psnr_heatmap.png",
+    "02_gaussian_class_ssim_heatmap.png",
+    "03_salt_pepper_class_psnr_heatmap.png",
+    "04_salt_pepper_class_ssim_heatmap.png",
+    "05_feature_correlation_heatmap.png",
+    "06_edge_preservation_comparison.png",
+    "07_sobel_edge_visual_comparison.png",
+    "08_texture_preservation_comparison.png",
+    "09_filter_win_distribution.png",
+    "10_quality_speed_comparison.png"
+  ]
+}

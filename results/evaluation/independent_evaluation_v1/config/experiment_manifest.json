@@ -1,0 +1,109 @@
+{
+  "evaluation_id": "independent_evaluation_v1",
+  "signature": "da55be24f90f1377d4b8ef0eea19202b87e9b7b2ad88fa27365c5cf5e141010f",
+  "sha256": {
+    "config/experiment_config.json": "67076fa66027a574a225a475452c9adc89b693bb658ffb03004a6490ef9e8a16",
+    "config/optimized_parameters_v1.json": "6c27c6805c7d3266986f4aac9e8544ebdb6a1b8fc9f01c2aac60360d70213802",
+    "data/samples/evaluation_samples.csv": "061fdae73e70db07013a8372d20f910d1e4be3fa1f18e17e4699b7bc7d1da162"
+  },
+  "inputs": {
+    "evaluation_id": "independent_evaluation_v1",
+    "sha256": {
+      "config/experiment_config.json": "67076fa66027a574a225a475452c9adc89b693bb658ffb03004a6490ef9e8a16",
+      "config/optimized_parameters_v1.json": "6c27c6805c7d3266986f4aac9e8544ebdb6a1b8fc9f01c2aac60360d70213802",
+      "data/samples/evaluation_samples.csv": "061fdae73e70db07013a8372d20f910d1e4be3fa1f18e17e4699b7bc7d1da162"
+    },
+    "partitions": {
+      "original_images": 2100,
+      "unique_pixel_contents": 2099,
+      "pilot": 105,
+      "evaluation": 1994,
+      "excluded": [
+        {
+          "image_id": "ucm_87ea6071cc1f554b414e",
+          "class_name": "airplane",
+          "filename": "airplane02.tif",
+          "relative_path": "data/raw/UCMerced_LandUse/Images/airplane/airplane02.tif",
+          "exclusion_reason": "duplicate_pixels",
+          "original_image_id": "ucm_bfe67416c85bde7c5249"
+        }
+      ],
+      "evaluation_class_counts": {
+        "agricultural": 95,
+        "airplane": 94,
+        "baseballdiamond": 95,
+        "beach": 95,
+        "buildings": 95,
+        "chaparral": 95,
+        "denseresidential": 95,
+        "forest": 95,
+        "freeway": 95,
+        "golfcourse": 95,
+        "harbor": 95,
+        "intersection": 95,
+        "mediumresidential": 95,
+        "mobilehomepark": 95,
+        "overpass": 95,
+        "parkinglot": 95,
+        "river": 95,
+        "runway": 95,
+        "sparseresidential": 95,
+        "storagetanks": 95,
+        "tenniscourt": 95
+      },
+      "duplicate_groups": [
+        [
+          "data/raw/UCMerced_LandUse/Images/airplane/airplane01.tif",
+          "data/raw/UCMerced_LandUse/Images/airplane/airplane02.tif"
+        ]
+      ],
+      "pixel_overlap": 0,
+      "id_overlap": 0,
+      "dimensions": {
+        "242x256": 1,
+        "247x247": 9,
+        "247x256": 1,
+        "249x256": 1,
+        "250x256": 2,
+        "252x256": 2,
+        "253x256": 6,
+        "254x256": 3,
+        "255x256": 4,
+        "256x247": 1,
+        "256x249": 2,
+        "256x251": 5,
+        "256x253": 3,
+        "256x254": 2,
+        "256x255": 1,
+        "256x256": 2056,
+        "257x257": 1
+      }
+    },
+    "pilot_verification": {
+      "grid_size": 140,
+      "pilot_rows": 147000,
+      "selections": 90,
+      "condition_parameter_pairs": 64,
+      "distinct_parameters": 24
+    },
+    "repetition_index": 0,
+    "random_seed": 42,
+    "image_files_sha256": "1b2df97354be4dd95ae1c2ec8bcb61315f88f77c44e5a170204fea97a1fb07d9",
+    "ssim_constants": {
+      "K1": 0.01,
+      "K2": 0.03
+    },
+    "versions": {
+      "numpy": "2.5.5",
+      "opencv": "5.1.0",
+      "skimage": "0.26.0"
+    }
+  },
+  "created_at": "2026-12-20T15:35:42.001314+03:00",
+  "snapshots": {
+    "config/experiment_config.json": "experiment_config_snapshot.json",
+    "config/optimized_parameters_v1.json": "optimized_parameters_snapshot.json",
+    "data/samples/evaluation_samples.csv": "evaluation_samples_snapshot.csv"
+  },
+  "workers": 4
+}

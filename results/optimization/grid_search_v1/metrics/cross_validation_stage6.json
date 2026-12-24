@@ -1,0 +1,27 @@
+{
+  "matched_baselines": 3150,
+  "matched_noisy": 1050,
+  "absolute_tolerance": 1e-10,
+  "relative_tolerance": 0,
+  "keys": [
+    "image_id",
+    "noise_type",
+    "noise_level",
+    "filter_name"
+  ],
+  "exact_fields": [
+    "seed",
+    "filter_parameters"
+  ],
+  "max_absolute_differences": {
+    "mse": 0.0,
+    "psnr_db": 0.0,
+    "ssim": 0.0,
+    "delta_psnr_db": 0.0,
+    "delta_ssim": 0.0,
+    "mse_reduction": 0.0,
+    "mse_reduction_percent": 0.0
+  },
+  "errors": [],
+  "passed": true
+}

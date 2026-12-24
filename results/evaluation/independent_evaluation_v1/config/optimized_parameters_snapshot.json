@@ -1,0 +1,789 @@
+{
+  "optimization_id": "grid_search_v1",
+  "baseline_id": "baseline_v1",
+  "selection_data": "105 pilot images only",
+  "independent_evaluation_performed": false,
+  "noise_type_and_level_known": true,
+  "conditions": [
+    {
+      "noise_type": "gaussian",
+      "noise_level": 5.0,
+      "filters": {
+        "gaussian": {
+          "psnr": {
+            "parameter_id": "G001",
+            "parameters": {
+              "kernel_size": 3,
+              "sigma_x": 0.5,
+              "sigma_y": 0.5
+            }
+          },
+          "ssim": {
+            "parameter_id": "G001",
+            "parameters": {
+              "kernel_size": 3,
+              "sigma_x": 0.5,
+              "sigma_y": 0.5
+            }
+          },
+          "balanced": {
+            "parameter_id": "G001",
+            "parameters": {
+              "kernel_size": 3,
+              "sigma_x": 0.5,
+              "sigma_y": 0.5
+            }
+          }
+        },
+        "median": {
+          "psnr": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "ssim": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "balanced": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          }
+        },
+        "bilateral": {
+          "psnr": {
+            "parameter_id": "B086",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 15,
+              "sigma_space": 3
+            }
+          },
+          "ssim": {
+            "parameter_id": "B089",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 25,
+              "sigma_space": 1
+            }
+          },
+          "balanced": {
+            "parameter_id": "B089",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 25,
+              "sigma_space": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 10.0,
+      "filters": {
+        "gaussian": {
+          "psnr": {
+            "parameter_id": "G001",
+            "parameters": {
+              "kernel_size": 3,
+              "sigma_x": 0.5,
+              "sigma_y": 0.5
+            }
+          },
+          "ssim": {
+            "parameter_id": "G002",
+            "parameters": {
+              "kernel_size": 3,
+              "sigma_x": 0.8,
+              "sigma_y": 0.8
+            }
+          },
+          "balanced": {
+            "parameter_id": "G002",
+            "parameters": {
+              "kernel_size": 3,
+              "sigma_x": 0.8,
+              "sigma_y": 0.8
+            }
+          }
+        },
+        "median": {
+          "psnr": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "ssim": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "balanced": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          }
+        },
+        "bilateral": {
+          "psnr": {
+            "parameter_id": "B093",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 50,
+              "sigma_space": 1
+            }
+          },
+          "ssim": {
+            "parameter_id": "B093",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 50,
+              "sigma_space": 1
+            }
+          },
+          "balanced": {
+            "parameter_id": "B093",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 50,
+              "sigma_space": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 20.0,
+      "filters": {
+        "gaussian": {
+          "psnr": {
+            "parameter_id": "G008",
+            "parameters": {
+              "kernel_size": 5,
+              "sigma_x": 0.8,
+              "sigma_y": 0.8
+            }
+          },
+          "ssim": {
+            "parameter_id": "G009",
+            "parameters": {
+              "kernel_size": 5,
+              "sigma_x": 1.0,
+              "sigma_y": 1.0
+            }
+          },
+          "balanced": {
+            "parameter_id": "G009",
+            "parameters": {
+              "kernel_size": 5,
+              "sigma_x": 1.0,
+              "sigma_y": 1.0
+            }
+          }
+        },
+        "median": {
+          "psnr": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "ssim": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "balanced": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          }
+        },
+        "bilateral": {
+          "psnr": {
+            "parameter_id": "B098",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 75,
+              "sigma_space": 3
+            }
+          },
+          "ssim": {
+            "parameter_id": "B098",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 75,
+              "sigma_space": 3
+            }
+          },
+          "balanced": {
+            "parameter_id": "B098",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 75,
+              "sigma_space": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 30.0,
+      "filters": {
+        "gaussian": {
+          "psnr": {
+            "parameter_id": "G015",
+            "parameters": {
+              "kernel_size": 7,
+              "sigma_x": 1.0,
+              "sigma_y": 1.0
+            }
+          },
+          "ssim": {
+            "parameter_id": "G015",
+            "parameters": {
+              "kernel_size": 7,
+              "sigma_x": 1.0,
+              "sigma_y": 1.0
+            }
+          },
+          "balanced": {
+            "parameter_id": "G015",
+            "parameters": {
+              "kernel_size": 7,
+              "sigma_x": 1.0,
+              "sigma_y": 1.0
+            }
+          }
+        },
+        "median": {
+          "psnr": {
+            "parameter_id": "M002",
+            "parameters": {
+              "kernel_size": 5
+            }
+          },
+          "ssim": {
+            "parameter_id": "M002",
+            "parameters": {
+              "kernel_size": 5
+            }
+          },
+          "balanced": {
+            "parameter_id": "M002",
+            "parameters": {
+              "kernel_size": 5
+            }
+          }
+        },
+        "bilateral": {
+          "psnr": {
+            "parameter_id": "B078",
+            "parameters": {
+              "diameter": 7,
+              "sigma_color": 150,
+              "sigma_space": 3
+            }
+          },
+          "ssim": {
+            "parameter_id": "B106",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 150,
+              "sigma_space": 3
+            }
+          },
+          "balanced": {
+            "parameter_id": "B078",
+            "parameters": {
+              "diameter": 7,
+              "sigma_color": 150,
+              "sigma_space": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "noise_type": "gaussian",
+      "noise_level": 50.0,
+      "filters": {
+        "gaussian": {
+          "psnr": {
+            "parameter_id": "G022",
+            "parameters": {
+              "kernel_size": 9,
+              "sigma_x": 1.5,
+              "sigma_y": 1.5
+            }
+          },
+          "ssim": {
+            "parameter_id": "G022",
+            "parameters": {
+              "kernel_size": 9,
+              "sigma_x": 1.5,
+              "sigma_y": 1.5
+            }
+          },
+          "balanced": {
+            "parameter_id": "G022",
+            "parameters": {
+              "kernel_size": 9,
+              "sigma_x": 1.5,
+              "sigma_y": 1.5
+            }
+          }
+        },
+        "median": {
+          "psnr": {
+            "parameter_id": "M003",
+            "parameters": {
+              "kernel_size": 7
+            }
+          },
+          "ssim": {
+            "parameter_id": "M003",
+            "parameters": {
+              "kernel_size": 7
+            }
+          },
+          "balanced": {
+            "parameter_id": "M003",
+            "parameters": {
+              "kernel_size": 7
+            }
+          }
+        },
+        "bilateral": {
+          "psnr": {
+            "parameter_id": "B110",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 200,
+              "sigma_space": 3
+            }
+          },
+          "ssim": {
+            "parameter_id": "B110",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 200,
+              "sigma_space": 3
+            }
+          },
+          "balanced": {
+            "parameter_id": "B110",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 200,
+              "sigma_space": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.01,
+      "filters": {
+        "gaussian": {
+          "psnr": {
+            "parameter_id": "G002",
+            "parameters": {
+              "kernel_size": 3,
+              "sigma_x": 0.8,
+              "sigma_y": 0.8
+            }
+          },
+          "ssim": {
+            "parameter_id": "G001",
+            "parameters": {
+              "kernel_size": 3,
+              "sigma_x": 0.5,
+              "sigma_y": 0.5
+            }
+          },
+          "balanced": {
+            "parameter_id": "G002",
+            "parameters": {
+              "kernel_size": 3,
+              "sigma_x": 0.8,
+              "sigma_y": 0.8
+            }
+          }
+        },
+        "median": {
+          "psnr": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "ssim": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "balanced": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          }
+        },
+        "bilateral": {
+          "psnr": {
+            "parameter_id": "B056",
+            "parameters": {
+              "diameter": 5,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          },
+          "ssim": {
+            "parameter_id": "B001",
+            "parameters": {
+              "diameter": 3,
+              "sigma_color": 15,
+              "sigma_space": 1
+            }
+          },
+          "balanced": {
+            "parameter_id": "B028",
+            "parameters": {
+              "diameter": 3,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          }
+        }
+      }
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.03,
+      "filters": {
+        "gaussian": {
+          "psnr": {
+            "parameter_id": "G009",
+            "parameters": {
+              "kernel_size": 5,
+              "sigma_x": 1.0,
+              "sigma_y": 1.0
+            }
+          },
+          "ssim": {
+            "parameter_id": "G009",
+            "parameters": {
+              "kernel_size": 5,
+              "sigma_x": 1.0,
+              "sigma_y": 1.0
+            }
+          },
+          "balanced": {
+            "parameter_id": "G009",
+            "parameters": {
+              "kernel_size": 5,
+              "sigma_x": 1.0,
+              "sigma_y": 1.0
+            }
+          }
+        },
+        "median": {
+          "psnr": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "ssim": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "balanced": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          }
+        },
+        "bilateral": {
+          "psnr": {
+            "parameter_id": "B112",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          },
+          "ssim": {
+            "parameter_id": "B056",
+            "parameters": {
+              "diameter": 5,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          },
+          "balanced": {
+            "parameter_id": "B056",
+            "parameters": {
+              "diameter": 5,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          }
+        }
+      }
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.05,
+      "filters": {
+        "gaussian": {
+          "psnr": {
+            "parameter_id": "G015",
+            "parameters": {
+              "kernel_size": 7,
+              "sigma_x": 1.0,
+              "sigma_y": 1.0
+            }
+          },
+          "ssim": {
+            "parameter_id": "G015",
+            "parameters": {
+              "kernel_size": 7,
+              "sigma_x": 1.0,
+              "sigma_y": 1.0
+            }
+          },
+          "balanced": {
+            "parameter_id": "G015",
+            "parameters": {
+              "kernel_size": 7,
+              "sigma_x": 1.0,
+              "sigma_y": 1.0
+            }
+          }
+        },
+        "median": {
+          "psnr": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "ssim": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "balanced": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          }
+        },
+        "bilateral": {
+          "psnr": {
+            "parameter_id": "B112",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          },
+          "ssim": {
+            "parameter_id": "B056",
+            "parameters": {
+              "diameter": 5,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          },
+          "balanced": {
+            "parameter_id": "B084",
+            "parameters": {
+              "diameter": 7,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          }
+        }
+      }
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.1,
+      "filters": {
+        "gaussian": {
+          "psnr": {
+            "parameter_id": "G016",
+            "parameters": {
+              "kernel_size": 7,
+              "sigma_x": 1.5,
+              "sigma_y": 1.5
+            }
+          },
+          "ssim": {
+            "parameter_id": "G022",
+            "parameters": {
+              "kernel_size": 9,
+              "sigma_x": 1.5,
+              "sigma_y": 1.5
+            }
+          },
+          "balanced": {
+            "parameter_id": "G022",
+            "parameters": {
+              "kernel_size": 9,
+              "sigma_x": 1.5,
+              "sigma_y": 1.5
+            }
+          }
+        },
+        "median": {
+          "psnr": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "ssim": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "balanced": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          }
+        },
+        "bilateral": {
+          "psnr": {
+            "parameter_id": "B112",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          },
+          "ssim": {
+            "parameter_id": "B084",
+            "parameters": {
+              "diameter": 7,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          },
+          "balanced": {
+            "parameter_id": "B084",
+            "parameters": {
+              "diameter": 7,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          }
+        }
+      }
+    },
+    {
+      "noise_type": "salt_pepper",
+      "noise_level": 0.2,
+      "filters": {
+        "gaussian": {
+          "psnr": {
+            "parameter_id": "G023",
+            "parameters": {
+              "kernel_size": 9,
+              "sigma_x": 2.0,
+              "sigma_y": 2.0
+            }
+          },
+          "ssim": {
+            "parameter_id": "G023",
+            "parameters": {
+              "kernel_size": 9,
+              "sigma_x": 2.0,
+              "sigma_y": 2.0
+            }
+          },
+          "balanced": {
+            "parameter_id": "G023",
+            "parameters": {
+              "kernel_size": 9,
+              "sigma_x": 2.0,
+              "sigma_y": 2.0
+            }
+          }
+        },
+        "median": {
+          "psnr": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "ssim": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          },
+          "balanced": {
+            "parameter_id": "M001",
+            "parameters": {
+              "kernel_size": 3
+            }
+          }
+        },
+        "bilateral": {
+          "psnr": {
+            "parameter_id": "B112",
+            "parameters": {
+              "diameter": 9,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          },
+          "ssim": {
+            "parameter_id": "B056",
+            "parameters": {
+              "diameter": 5,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          },
+          "balanced": {
+            "parameter_id": "B084",
+            "parameters": {
+              "diameter": 7,
+              "sigma_color": 200,
+              "sigma_space": 10
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "random_seed": 42,
+  "dataset_path": "data/raw",
+  "results_path": "results",
+  "image_mode": "RGB",
+  "noise": {
+    "gaussian": {
+      "mean": 0.0,
+      "sigma_levels": [
+        5,
+        10,
+        20,
+        30,
+        50
+      ]
+    },
+    "salt_pepper": {
+      "density_levels": [
+        0.01,
+        0.03,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "salt_ratio": 0.5
+    }
+  },
+  "filters": {
+    "gaussian": {
+      "kernel_size": 5,
+      "sigma_x": 1.0,
+      "sigma_y": 1.0
+    },
+    "median": {
+      "kernel_size": 3
+    },
+    "bilateral": {
+      "diameter": 5,
+      "sigma_color": 50.0,
+      "sigma_space": 3.0
+    }
+  },
+  "metrics": {
+    "data_range": 255,
+    "ssim": {
+      "channel_axis": -1,
+      "gaussian_weights": true,
+      "sigma": 1.5,
+      "win_size": 11,
+      "use_sample_covariance": false
+    }
+  },
+  "benchmark": {
+    "warmup_runs": 3,
+    "timing_repetitions": 5,
+    "opencv_threads": 1,
+    "use_opencl": false
+  },
+  "baseline_id": "baseline_v1",
+  "repetition_index": 0,
+  "ssim_constants": {
+    "K1": 0.01,
+    "K2": 0.03
+  }
+}

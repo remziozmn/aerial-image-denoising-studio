@@ -1,0 +1,125 @@
+{
+  "evaluation_id": "independent_evaluation_v1",
+  "passed": true,
+  "counts": {
+    "images": 1994,
+    "classes": 21,
+    "noise_conditions": 19940,
+    "method_rows": 259220,
+    "filtered_method_rows": 239280,
+    "unique_quality": 147556,
+    "unique_filtered": 127616,
+    "condition_parameter_pairs": 64,
+    "filter_configurations": 24,
+    "timing_measurements": 638080
+  },
+  "input_sha256_before": {
+    "config/experiment_config.json": "67076fa66027a574a225a475452c9adc89b693bb658ffb03004a6490ef9e8a16",
+    "config/optimized_parameters_v1.json": "6c27c6805c7d3266986f4aac9e8544ebdb6a1b8fc9f01c2aac60360d70213802",
+    "data/samples/evaluation_samples.csv": "061fdae73e70db07013a8372d20f910d1e4be3fa1f18e17e4699b7bc7d1da162"
+  },
+  "input_sha256_after": {
+    "config/experiment_config.json": "67076fa66027a574a225a475452c9adc89b693bb658ffb03004a6490ef9e8a16",
+    "config/optimized_parameters_v1.json": "6c27c6805c7d3266986f4aac9e8544ebdb6a1b8fc9f01c2aac60360d70213802",
+    "data/samples/evaluation_samples.csv": "061fdae73e70db07013a8372d20f910d1e4be3fa1f18e17e4699b7bc7d1da162"
+  },
+  "partitions": {
+    "original_images": 2100,
+    "unique_pixel_contents": 2099,
+    "pilot": 105,
+    "evaluation": 1994,
+    "excluded": [
+      {
+        "image_id": "ucm_87ea6071cc1f554b414e",
+        "class_name": "airplane",
+        "filename": "airplane02.tif",
+        "relative_path": "data/raw/UCMerced_LandUse/Images/airplane/airplane02.tif",
+        "exclusion_reason": "duplicate_pixels",
+        "original_image_id": "ucm_bfe67416c85bde7c5249"
+      }
+    ],
+    "evaluation_class_counts": {
+      "agricultural": 95,
+      "airplane": 94,
+      "baseballdiamond": 95,
+      "beach": 95,
+      "buildings": 95,
+      "chaparral": 95,
+      "denseresidential": 95,
+      "forest": 95,
+      "freeway": 95,
+      "golfcourse": 95,
+      "harbor": 95,
+      "intersection": 95,
+      "mediumresidential": 95,
+      "mobilehomepark": 95,
+      "overpass": 95,
+      "parkinglot": 95,
+      "river": 95,
+      "runway": 95,
+      "sparseresidential": 95,
+      "storagetanks": 95,
+      "tenniscourt": 95
+    },
+    "duplicate_groups": [
+      [
+        "data/raw/UCMerced_LandUse/Images/airplane/airplane01.tif",
+        "data/raw/UCMerced_LandUse/Images/airplane/airplane02.tif"
+      ]
+    ],
+    "pixel_overlap": 0,
+    "id_overlap": 0,
+    "dimensions": {
+      "242x256": 1,
+      "247x247": 9,
+      "247x256": 1,
+      "249x256": 1,
+      "250x256": 2,
+      "252x256": 2,
+      "253x256": 6,
+      "254x256": 3,
+      "255x256": 4,
+      "256x247": 1,
+      "256x249": 2,
+      "256x251": 5,
+      "256x253": 3,
+      "256x254": 2,
+      "256x255": 1,
+      "256x256": 2056,
+      "257x257": 1
+    }
+  },
+  "snapshots_match": true,
+  "unchanged_evaluation_files": 1994,
+  "unique_result_ids_verified": 147556,
+  "role_links_verified": 259220,
+  "input_digests_verified": 127616,
+  "timing_groups_verified": 127616,
+  "seeds_verified": 19940,
+  "file_sha256": {
+    "metrics/evaluation_unique_quality.csv": "d7d21280f2d713d7bcef6171c939fbbf1810a9c03dd6a9a64c63e90ffafaacf5",
+    "metrics/evaluation_quality_metrics.csv": "7d159d6b72cd5f768dc6f02903a0645ca589b54374c3f62bed3949aebf841842",
+    "metrics/evaluation_timing.csv": "37d3f94cd56a8e901d0718ade08dc3f4f2bd94ee19d6a0baa45a7e91e89050b7",
+    "metrics/evaluation_noise_level_summary.csv": "5bc91cae8a5c8da78582ca57c04c208d49960019f9b98098a19a6e6f80ce9c3a",
+    "metrics/evaluation_filter_summary.csv": "810979afca8a4c70dd98c94a0a0aea9a4a8a93480c275fd9060518ed34cc43ab",
+    "metrics/evaluation_class_summary.csv": "72cd935b0495591470a24410d4944e569873a6086900e8e058076b82f28ea28d",
+    "metrics/evaluation_baseline_vs_optimized.csv": "cf4e11accf2b4d120de79032ff08103b73307c8619db80403ab54cc2391477e9",
+    "metrics/evaluation_negative_improvements.csv": "e5f7cdc407eeb72f6f4d489521dff7626bafcb0f34dfd3a74a8c479884167f23",
+    "metrics/evaluation_metric_disagreement.csv": "9449fab48e6e410bf88b1b3179b72b69610b2809e9c4cd71281adf1008018e0d",
+    "metrics/evaluation_best_methods.csv": "2153cc3f6e5f2bdbe14686b13d6639a2848e95288cff3c4a5ad3fb59c701d15a",
+    "metrics/pilot_vs_evaluation.csv": "0e46fdbdd5660e7fefdf7415351eda614dd18b0b162a98e74c8d2c34593a2f53",
+    "figures/01_gaussian_evaluation_psnr.png": "4b2b65c70e7a174a7d1a2bd4007f17dd727747ce3ffc083df6186299331d5185",
+    "figures/02_gaussian_evaluation_ssim.png": "d0ed2491f5193de962e40872fbd5040a85d1299144d9a49812940b7652aaaab5",
+    "figures/03_salt_pepper_evaluation_psnr.png": "d9d6a6e5bd2cc60aefe47dff9b5b944cbecff567a057950b3a06ba5002ca839d",
+    "figures/04_salt_pepper_evaluation_ssim.png": "e5e14c41dd74ba3c8c0a58e43be9d8d3ce7673be148215175688ef69bbd5f5a7",
+    "figures/05_baseline_vs_balanced_gaussian.png": "3d572a65662e7d5872fb6cfe7e4e2618b2a013fb6e63a38445bbd2f76dac2d6d",
+    "figures/06_baseline_vs_balanced_salt_pepper.png": "c6f55b92d7c2556ae1f1a51991279a8f1bcb658dafd9c2627a95d2ee926b1fde",
+    "figures/07_evaluation_processing_time.png": "53adbb5358d1f03e42e06b5e095fdc3e3c50f14fdab69b8fe5edb82482350c1f",
+    "figures/08_evaluation_quality_time_tradeoff.png": "31f688154a7e4aa88a9e6b8ea5d1234e7d68ac1040ae3cf95db3ae13dc9dd8c7",
+    "figures/09_evaluation_improvement_rates.png": "4c55c23a67eb57ee656c6cea3b8d14ae5c33a57f45b490dd39c83abb0c18a750",
+    "figures/10_pilot_vs_evaluation.png": "572f1d62ccdc0481c1a922fbefe20d030d15e81c7e98b51ba433b5df46748271",
+    "figures/11_evaluation_metric_disagreement.png": "4a86247b2f817cacf33ebf993aaf4df705b08df96e8dbdf7c945706382cc6a6b",
+    "figures/12_evaluation_summary_table.png": "e0d5fd836406688666af3fd9f8602e88b28f5e0f129d1c7b5c50b6ef448768f1"
+  },
+  "errors": []
+}

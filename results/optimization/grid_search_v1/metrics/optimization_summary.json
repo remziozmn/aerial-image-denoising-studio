@@ -1,0 +1,131 @@
+{
+  "status": "complete",
+  "optimization_id": "grid_search_v1",
+  "pilot_only": true,
+  "evaluation_performed": false,
+  "known_noise_conditions": true,
+  "base_seed": 42,
+  "repetition_index": 0,
+  "ssim": {
+    "channel_axis": -1,
+    "gaussian_weights": true,
+    "sigma": 1.5,
+    "win_size": 11,
+    "use_sample_covariance": false,
+    "K1": 0.01,
+    "K2": 0.03
+  },
+  "search": {
+    "signature": "739c18b07bda97cd730499bd8f103befd0480eb7df04722a798615e51ae566db",
+    "workers": 4,
+    "resumed_images": 0,
+    "serial_check": [
+      "G001",
+      "M001",
+      "B001"
+    ],
+    "estimate": {
+      "images": 5,
+      "evaluations": 7000,
+      "seconds": 77.3587142000033,
+      "estimated_total_seconds": 1624.5329982000694
+    },
+    "completed_images": 105,
+    "elapsed_seconds": 1237.8887713000004,
+    "search_seconds": 1238.1219539000012
+  },
+  "counts": {
+    "images": 105,
+    "classes": 21,
+    "conditions": 1050,
+    "parameters": 140,
+    "filtered_evaluations": 147000,
+    "by_filter": {
+      "bilateral": 117600,
+      "gaussian": 25200,
+      "median": 4200
+    },
+    "parameter_summaries": 1400,
+    "selections": 90,
+    "roles_with_baseline": 120,
+    "distinct_benchmark_pairs": 64,
+    "distinct_benchmark_parameters": 24,
+    "warmup_calls": 72,
+    "timing_groups": 6720,
+    "timing_measurements": 33600
+  },
+  "warmups_by_parameter": {
+    "B038": 3,
+    "G009": 3,
+    "M001": 3,
+    "B086": 3,
+    "G001": 3,
+    "B093": 3,
+    "B098": 3,
+    "G008": 3,
+    "B078": 3,
+    "G015": 3,
+    "M002": 3,
+    "B110": 3,
+    "G022": 3,
+    "M003": 3,
+    "B056": 3,
+    "G002": 3,
+    "B112": 3,
+    "G016": 3,
+    "G023": 3,
+    "B089": 3,
+    "B106": 3,
+    "B001": 3,
+    "B084": 3,
+    "B028": 3
+  },
+  "cross_validation_stage6": {
+    "matched_baselines": 3150,
+    "matched_noisy": 1050,
+    "absolute_tolerance": 1e-10,
+    "relative_tolerance": 0,
+    "keys": [
+      "image_id",
+      "noise_type",
+      "noise_level",
+      "filter_name"
+    ],
+    "exact_fields": [
+      "seed",
+      "filter_parameters"
+    ],
+    "max_absolute_differences": {
+      "mse": 0.0,
+      "psnr_db": 0.0,
+      "ssim": 0.0,
+      "delta_psnr_db": 0.0,
+      "delta_ssim": 0.0,
+      "mse_reduction": 0.0,
+      "mse_reduction_percent": 0.0
+    },
+    "errors": [],
+    "passed": true
+  },
+  "benchmark_seconds": 17.60488549999718,
+  "boundary_selections": 69,
+  "figures": [
+    "01_gaussian_parameter_heatmaps.png",
+    "02_gaussian_ssim_heatmaps.png",
+    "03_median_kernel_vs_psnr.png",
+    "04_median_kernel_vs_ssim.png",
+    "05_bilateral_sigma_color_analysis.png",
+    "06_bilateral_sigma_space_analysis.png",
+    "07_bilateral_diameter_analysis.png",
+    "08_gaussian_noise_baseline_vs_optimized_psnr.png",
+    "09_gaussian_noise_baseline_vs_optimized_ssim.png",
+    "10_salt_pepper_baseline_vs_optimized_psnr.png",
+    "11_salt_pepper_baseline_vs_optimized_ssim.png",
+    "12_selected_parameters_processing_time.png",
+    "13_optimization_gain_heatmap.png",
+    "14_quality_time_tradeoff.png",
+    "15_optimized_parameter_summary.png"
+  ],
+  "errors": [],
+  "runner_seconds": 1273.355997400009
+}

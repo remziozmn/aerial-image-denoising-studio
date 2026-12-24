@@ -1,0 +1,2 @@
+image_id,class_name,filename,relative_path,exclusion_reason,original_image_id
+ucm_87ea6071cc1f554b414e,airplane,airplane02.tif,data/raw/UCMerced_LandUse/Images/airplane/airplane02.tif,duplicate_pixels,ucm_bfe67416c85bde7c5249

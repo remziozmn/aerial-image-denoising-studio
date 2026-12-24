@@ -1,0 +1,398 @@
+{
+  "scope": "Five pilot images only",
+  "reference": "original RGB uint8",
+  "metrics": [
+    "mse",
+    "psnr_db",
+    "ssim"
+  ],
+  "data_range": 255,
+  "ssim": {
+    "channel_axis": -1,
+    "gaussian_weights": true,
+    "sigma": 1.5,
+    "win_size": 11,
+    "use_sample_covariance": false,
+    "K1": 0.01,
+    "K2": 0.03
+  },
+  "filter_parameters": {
+    "gaussian": {
+      "kernel_size": 5,
+      "sigma_x": 1.0,
+      "sigma_y": 1.0
+    },
+    "median": {
+      "kernel_size": 3
+    },
+    "bilateral": {
+      "diameter": 5,
+      "sigma_color": 50.0,
+      "sigma_space": 3.0
+    }
+  },
+  "benchmark": {
+    "warmup_runs": 3,
+    "timing_repetitions": 5,
+    "opencv_threads": 1,
+    "use_opencl": false
+  },
+  "base_seed": 42,
+  "repetition_index": 0,
+  "images": [
+    {
+      "image_id": "ucm_be77c862bd5c7ac74a66",
+      "filename": "airplane19.tif",
+      "class_name": "airplane",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "image_id": "ucm_9af89f708233dc080276",
+      "filename": "forest20.tif",
+      "class_name": "forest",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "image_id": "ucm_1d422b05e55dedfb383b",
+      "filename": "beach03.tif",
+      "class_name": "beach",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "image_id": "ucm_505a1a1f3ae86ea03bc3",
+      "filename": "harbor44.tif",
+      "class_name": "harbor",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "image_id": "ucm_e2ad4db17e1490038898",
+      "filename": "chaparral69.tif",
+      "class_name": "chaparral",
+      "width": 256,
+      "height": 256
+    }
+  ],
+  "noise_conditions": {
+    "gaussian": 20,
+    "salt_pepper": 0.05
+  },
+  "counts": {
+    "original_images": 5,
+    "noisy_images": 10,
+    "noisy_evaluations": 10,
+    "filtered_evaluations": 30,
+    "quality_evaluations": 40,
+    "timing_groups": 30,
+    "timing_measurements": 150,
+    "warmup_calls": 9
+  },
+  "by_noise_and_method": [
+    {
+      "noise_type": "gaussian",
+      "method": "noisy",
+      "images": 5,
+      "mean_mse": 394.4086456298828,
+      "mean_psnr_db": 22.17177011696661,
+      "mean_ssim": 0.565166220622306,
+      "mean_delta_psnr_db": 0.0,
+      "mean_delta_ssim": 0.0,
+      "mean_mse_reduction": 0.0,
+      "mean_mse_reduction_percent": 0.0
+    },
+    {
+      "noise_type": "gaussian",
+      "method": "gaussian",
+      "images": 5,
+      "mean_mse": 223.25242411295574,
+      "mean_psnr_db": 25.467131827586037,
+      "mean_ssim": 0.747115051714738,
+      "mean_delta_psnr_db": 3.2953617106194257,
+      "mean_delta_ssim": 0.18194883109243196,
+      "mean_mse_reduction": 171.15622151692708,
+      "mean_mse_reduction_percent": 43.2664800393032,
+      "improvement_counts": {
+        "delta_psnr_db": {
+          "positive": 4,
+          "negative": 1,
+          "zero": 0,
+          "undefined": 0
+        },
+        "delta_ssim": {
+          "positive": 4,
+          "negative": 1,
+          "zero": 0,
+          "undefined": 0
+        },
+        "mse_reduction": {
+          "positive": 4,
+          "negative": 1,
+          "zero": 0,
+          "undefined": 0
+        },
+        "mse_reduction_percent": {
+          "positive": 4,
+          "negative": 1,
+          "zero": 0,
+          "undefined": 0
+        }
+      },
+      "median_time_ms": 0.0901
+    },
+    {
+      "noise_type": "gaussian",
+      "method": "median",
+      "images": 5,
+      "mean_mse": 233.9899841308594,
+      "mean_psnr_db": 25.015383870544024,
+      "mean_ssim": 0.6904935713808612,
+      "mean_delta_psnr_db": 2.843613753577414,
+      "mean_delta_ssim": 0.12532735075855508,
+      "mean_mse_reduction": 160.41866149902341,
+      "mean_mse_reduction_percent": 40.66058971315698,
+      "improvement_counts": {
+        "delta_psnr_db": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        },
+        "delta_ssim": {
+          "positive": 4,
+          "negative": 1,
+          "zero": 0,
+          "undefined": 0
+        },
+        "mse_reduction": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        },
+        "mse_reduction_percent": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        }
+      },
+      "median_time_ms": 0.038
+    },
+    {
+      "noise_type": "gaussian",
+      "method": "bilateral",
+      "images": 5,
+      "mean_mse": 143.56112976074218,
+      "mean_psnr_db": 26.63822136218367,
+      "mean_ssim": 0.7459256381145621,
+      "mean_delta_psnr_db": 4.46645124521706,
+      "mean_delta_ssim": 0.18075941749225605,
+      "mean_mse_reduction": 250.84751586914064,
+      "mean_mse_reduction_percent": 63.63655173681621,
+      "improvement_counts": {
+        "delta_psnr_db": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        },
+        "delta_ssim": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        },
+        "mse_reduction": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        },
+        "mse_reduction_percent": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        }
+      },
+      "median_time_ms": 0.3173
+    },
+    {
+      "noise_type": "salt_pepper",
+      "method": "noisy",
+      "images": 5,
+      "mean_mse": 962.6904642740885,
+      "mean_psnr_db": 18.30396249095644,
+      "mean_ssim": 0.5051177816676554,
+      "mean_delta_psnr_db": 0.0,
+      "mean_delta_ssim": 0.0,
+      "mean_mse_reduction": 0.0,
+      "mean_mse_reduction_percent": 0.0
+    },
+    {
+      "noise_type": "salt_pepper",
+      "method": "gaussian",
+      "images": 5,
+      "mean_mse": 288.6865956624349,
+      "mean_psnr_db": 24.058358602388026,
+      "mean_ssim": 0.6762118633164542,
+      "mean_delta_psnr_db": 5.754396111431585,
+      "mean_delta_ssim": 0.1710940816487988,
+      "mean_mse_reduction": 674.0038686116536,
+      "mean_mse_reduction_percent": 70.08515714173805,
+      "improvement_counts": {
+        "delta_psnr_db": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        },
+        "delta_ssim": {
+          "positive": 4,
+          "negative": 1,
+          "zero": 0,
+          "undefined": 0
+        },
+        "mse_reduction": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        },
+        "mse_reduction_percent": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        }
+      },
+      "median_time_ms": 0.0904
+    },
+    {
+      "noise_type": "salt_pepper",
+      "method": "median",
+      "images": 5,
+      "mean_mse": 163.83551635742188,
+      "mean_psnr_db": 27.41103962717601,
+      "mean_ssim": 0.8544743141601414,
+      "mean_delta_psnr_db": 9.107077136219567,
+      "mean_delta_ssim": 0.34935653249248594,
+      "mean_mse_reduction": 798.8549479166667,
+      "mean_mse_reduction_percent": 82.84928921628338,
+      "improvement_counts": {
+        "delta_psnr_db": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        },
+        "delta_ssim": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        },
+        "mse_reduction": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        },
+        "mse_reduction_percent": {
+          "positive": 5,
+          "negative": 0,
+          "zero": 0,
+          "undefined": 0
+        }
+      },
+      "median_time_ms": 0.0382
+    },
+    {
+      "noise_type": "salt_pepper",
+      "method": "bilateral",
+      "images": 5,
+      "mean_mse": 976.5152842203776,
+      "mean_psnr_db": 18.239519777237334,
+      "mean_ssim": 0.47485581219776396,
+      "mean_delta_psnr_db": -0.06444271371910659,
+      "mean_delta_ssim": -0.03026196946989147,
+      "mean_mse_reduction": -13.824819946289063,
+      "mean_mse_reduction_percent": -1.5011885115616135,
+      "improvement_counts": {
+        "delta_psnr_db": {
+          "positive": 0,
+          "negative": 5,
+          "zero": 0,
+          "undefined": 0
+        },
+        "delta_ssim": {
+          "positive": 0,
+          "negative": 5,
+          "zero": 0,
+          "undefined": 0
+        },
+        "mse_reduction": {
+          "positive": 0,
+          "negative": 5,
+          "zero": 0,
+          "undefined": 0
+        },
+        "mse_reduction_percent": {
+          "positive": 0,
+          "negative": 5,
+          "zero": 0,
+          "undefined": 0
+        }
+      },
+      "median_time_ms": 0.3111
+    }
+  ],
+  "median_time_ms_by_filter": {
+    "bilateral": 0.3124,
+    "gaussian": 0.09025,
+    "median": 0.03815
+  },
+  "improvement_counts": {
+    "delta_psnr_db": {
+      "positive": 24,
+      "negative": 6,
+      "zero": 0,
+      "undefined": 0
+    },
+    "delta_ssim": {
+      "positive": 22,
+      "negative": 8,
+      "zero": 0,
+      "undefined": 0
+    },
+    "mse_reduction": {
+      "positive": 24,
+      "negative": 6,
+      "zero": 0,
+      "undefined": 0
+    },
+    "mse_reduction_percent": {
+      "positive": 24,
+      "negative": 6,
+      "zero": 0,
+      "undefined": 0
+    }
+  },
+  "validation": {
+    "passed": true,
+    "psnr_opencv_matches": 40,
+    "max_psnr_difference_db": 7.105427357601002e-15,
+    "matched_noisy_inputs": 10,
+    "consistent_repeat_groups": 30,
+    "unchanged_inputs": true,
+    "warmups_by_filter": {
+      "gaussian": 3,
+      "median": 3,
+      "bilateral": 3
+    }
+  },
+  "errors": []
+}

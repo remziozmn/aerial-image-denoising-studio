@@ -1,0 +1,350 @@
+{
+  "opencv_version": "5.1.0",
+  "filter_parameters": {
+    "gaussian": {
+      "kernel_size": 5,
+      "sigma_x": 1.0,
+      "sigma_y": 1.0
+    },
+    "median": {
+      "kernel_size": 3
+    },
+    "bilateral": {
+      "diameter": 5,
+      "sigma_color": 50.0,
+      "sigma_space": 3.0
+    }
+  },
+  "base_seed": 42,
+  "repetition_index": 0,
+  "pilot_images": 105,
+  "noise_generations": 1050,
+  "matched_stage3_inputs": 1050,
+  "filter_applications": 3150,
+  "by_filter": {
+    "gaussian": 1050,
+    "median": 1050,
+    "bilateral": 1050
+  },
+  "by_noise_type": {
+    "gaussian": 1575,
+    "salt_pepper": 1575
+  },
+  "successful_validations": 3150,
+  "failed_validations": 0,
+  "original_unchanged": true,
+  "noisy_input_unchanged": true,
+  "figures": {
+    "01_gaussian_noise_filter_comparison.png": {
+      "title": "Gaussian noise on an airplane image at five levels",
+      "rows": [
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "gaussian",
+          "noise_level": 5,
+          "label": "σ = 5"
+        },
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "gaussian",
+          "noise_level": 10,
+          "label": "σ = 10"
+        },
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "gaussian",
+          "noise_level": 20,
+          "label": "σ = 20"
+        },
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "gaussian",
+          "noise_level": 30,
+          "label": "σ = 30"
+        },
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "gaussian",
+          "noise_level": 50,
+          "label": "σ = 50"
+        }
+      ],
+      "crop": null,
+      "residuals": false
+    },
+    "02_salt_pepper_filter_comparison.png": {
+      "title": "Salt-and-pepper noise on an airplane image at five levels",
+      "rows": [
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.01,
+          "label": "1% density"
+        },
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.03,
+          "label": "3% density"
+        },
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.05,
+          "label": "5% density"
+        },
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.1,
+          "label": "10% density"
+        },
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.2,
+          "label": "20% density"
+        }
+      ],
+      "crop": null,
+      "residuals": false
+    },
+    "03_gaussian_class_comparison.png": {
+      "title": "Gaussian noise (σ = 20) across five land-use classes",
+      "rows": [
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "gaussian",
+          "noise_level": 20,
+          "label": "Airplane"
+        },
+        {
+          "image_id": "ucm_9af89f708233dc080276",
+          "filename": "forest20.tif",
+          "class_name": "forest",
+          "noise_type": "gaussian",
+          "noise_level": 20,
+          "label": "Forest"
+        },
+        {
+          "image_id": "ucm_1d422b05e55dedfb383b",
+          "filename": "beach03.tif",
+          "class_name": "beach",
+          "noise_type": "gaussian",
+          "noise_level": 20,
+          "label": "Beach"
+        },
+        {
+          "image_id": "ucm_505a1a1f3ae86ea03bc3",
+          "filename": "harbor44.tif",
+          "class_name": "harbor",
+          "noise_type": "gaussian",
+          "noise_level": 20,
+          "label": "Harbor"
+        },
+        {
+          "image_id": "ucm_e2ad4db17e1490038898",
+          "filename": "chaparral69.tif",
+          "class_name": "chaparral",
+          "noise_type": "gaussian",
+          "noise_level": 20,
+          "label": "Chaparral"
+        }
+      ],
+      "crop": null,
+      "residuals": false
+    },
+    "04_salt_pepper_class_comparison.png": {
+      "title": "Salt-and-pepper noise (density = 5%) across five land-use classes",
+      "rows": [
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.05,
+          "label": "Airplane"
+        },
+        {
+          "image_id": "ucm_9af89f708233dc080276",
+          "filename": "forest20.tif",
+          "class_name": "forest",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.05,
+          "label": "Forest"
+        },
+        {
+          "image_id": "ucm_1d422b05e55dedfb383b",
+          "filename": "beach03.tif",
+          "class_name": "beach",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.05,
+          "label": "Beach"
+        },
+        {
+          "image_id": "ucm_505a1a1f3ae86ea03bc3",
+          "filename": "harbor44.tif",
+          "class_name": "harbor",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.05,
+          "label": "Harbor"
+        },
+        {
+          "image_id": "ucm_e2ad4db17e1490038898",
+          "filename": "chaparral69.tif",
+          "class_name": "chaparral",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.05,
+          "label": "Chaparral"
+        }
+      ],
+      "crop": null,
+      "residuals": false
+    },
+    "05_gaussian_zoom_comparison.png": {
+      "title": "Harbor detail with Gaussian noise (σ = 20)",
+      "rows": [
+        {
+          "image_id": "ucm_505a1a1f3ae86ea03bc3",
+          "filename": "harbor44.tif",
+          "class_name": "harbor",
+          "noise_type": "gaussian",
+          "noise_level": 20,
+          "label": ""
+        }
+      ],
+      "crop": {
+        "x": 22,
+        "y": 90,
+        "size": 64
+      },
+      "residuals": false
+    },
+    "06_salt_pepper_zoom_comparison.png": {
+      "title": "Harbor detail with Salt-and-pepper noise (density = 5%)",
+      "rows": [
+        {
+          "image_id": "ucm_505a1a1f3ae86ea03bc3",
+          "filename": "harbor44.tif",
+          "class_name": "harbor",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.05,
+          "label": ""
+        }
+      ],
+      "crop": {
+        "x": 22,
+        "y": 90,
+        "size": 64
+      },
+      "residuals": false
+    },
+    "07_gaussian_residual_maps.png": {
+      "title": "Airplane residuals with Gaussian noise (σ = 20)",
+      "rows": [
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "gaussian",
+          "noise_level": 20,
+          "label": ""
+        }
+      ],
+      "crop": null,
+      "residuals": true
+    },
+    "08_salt_pepper_residual_maps.png": {
+      "title": "Airplane residuals with Salt-and-pepper noise (density = 5%)",
+      "rows": [
+        {
+          "image_id": "ucm_be77c862bd5c7ac74a66",
+          "filename": "airplane19.tif",
+          "class_name": "airplane",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.05,
+          "label": ""
+        }
+      ],
+      "crop": null,
+      "residuals": true
+    },
+    "09_edge_detail_comparison.png": {
+      "title": "Pier edges and boats under two noise conditions",
+      "rows": [
+        {
+          "image_id": "ucm_505a1a1f3ae86ea03bc3",
+          "filename": "harbor44.tif",
+          "class_name": "harbor",
+          "noise_type": "gaussian",
+          "noise_level": 20,
+          "label": "Gaussian noise\nσ = 20"
+        },
+        {
+          "image_id": "ucm_505a1a1f3ae86ea03bc3",
+          "filename": "harbor44.tif",
+          "class_name": "harbor",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.05,
+          "label": "Salt-and-pepper\n5% density"
+        }
+      ],
+      "crop": {
+        "x": 151,
+        "y": 13,
+        "size": 80
+      },
+      "residuals": false
+    },
+    "10_texture_detail_comparison.png": {
+      "title": "Fine canopy texture under two noise conditions",
+      "rows": [
+        {
+          "image_id": "ucm_9af89f708233dc080276",
+          "filename": "forest20.tif",
+          "class_name": "forest",
+          "noise_type": "gaussian",
+          "noise_level": 20,
+          "label": "Gaussian noise\nσ = 20"
+        },
+        {
+          "image_id": "ucm_9af89f708233dc080276",
+          "filename": "forest20.tif",
+          "class_name": "forest",
+          "noise_type": "salt_pepper",
+          "noise_level": 0.05,
+          "label": "Salt-and-pepper\n5% density"
+        }
+      ],
+      "crop": {
+        "x": 90,
+        "y": 42,
+        "size": 80
+      },
+      "residuals": false
+    }
+  },
+  "errors": []
+}

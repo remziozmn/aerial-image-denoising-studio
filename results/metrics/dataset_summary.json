@@ -1,0 +1,337 @@
+{
+  "total_images": 2100,
+  "readable_images": 2100,
+  "unreadable_files": [],
+  "duplicate_members": 2,
+  "total_classes": 21,
+  "class_counts": {
+    "agricultural": 100,
+    "airplane": 100,
+    "baseballdiamond": 100,
+    "beach": 100,
+    "buildings": 100,
+    "chaparral": 100,
+    "denseresidential": 100,
+    "forest": 100,
+    "freeway": 100,
+    "golfcourse": 100,
+    "harbor": 100,
+    "intersection": 100,
+    "mediumresidential": 100,
+    "mobilehomepark": 100,
+    "overpass": 100,
+    "parkinglot": 100,
+    "river": 100,
+    "runway": 100,
+    "sparseresidential": 100,
+    "storagetanks": 100,
+    "tenniscourt": 100
+  },
+  "matches_expected_counts": true,
+  "file_size_bytes": 439087240,
+  "formats": {
+    "TIFF": 2100
+  },
+  "dtypes": {
+    "uint8": 2100
+  },
+  "channels": {
+    "3": 2100
+  },
+  "dimensions": {
+    "242x256": 1,
+    "247x247": 9,
+    "247x256": 1,
+    "249x256": 1,
+    "250x256": 2,
+    "252x256": 2,
+    "253x256": 6,
+    "254x256": 3,
+    "255x256": 4,
+    "256x247": 1,
+    "256x249": 2,
+    "256x251": 5,
+    "256x253": 3,
+    "256x254": 2,
+    "256x255": 1,
+    "256x256": 2056,
+    "257x257": 1
+  },
+  "unexpected_dimensions": [
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/airplane/airplane55.tif",
+      "width": 253,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/airplane/airplane59.tif",
+      "width": 256,
+      "height": 253
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/airplane/airplane76.tif",
+      "width": 253,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/baseballdiamond/baseballdiamond15.tif",
+      "width": 256,
+      "height": 253
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/baseballdiamond/baseballdiamond35.tif",
+      "width": 252,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/baseballdiamond/baseballdiamond45.tif",
+      "width": 250,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/baseballdiamond/baseballdiamond93.tif",
+      "width": 256,
+      "height": 255
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/beach/beach57.tif",
+      "width": 252,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/buildings/buildings96.tif",
+      "width": 247,
+      "height": 247
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/golfcourse/golfcourse04.tif",
+      "width": 256,
+      "height": 251
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/golfcourse/golfcourse05.tif",
+      "width": 256,
+      "height": 251
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/golfcourse/golfcourse06.tif",
+      "width": 256,
+      "height": 251
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/golfcourse/golfcourse07.tif",
+      "width": 256,
+      "height": 251
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/harbor/harbor10.tif",
+      "width": 257,
+      "height": 257
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/harbor/harbor43.tif",
+      "width": 253,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/intersection/intersection99.tif",
+      "width": 249,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/mobilehomepark/mobilehomepark22.tif",
+      "width": 253,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/mobilehomepark/mobilehomepark23.tif",
+      "width": 253,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/mobilehomepark/mobilehomepark24.tif",
+      "width": 253,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/mobilehomepark/mobilehomepark33.tif",
+      "width": 256,
+      "height": 253
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/overpass/overpass59.tif",
+      "width": 256,
+      "height": 254
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/overpass/overpass62.tif",
+      "width": 255,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/overpass/overpass64.tif",
+      "width": 247,
+      "height": 247
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/overpass/overpass65.tif",
+      "width": 247,
+      "height": 247
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/overpass/overpass66.tif",
+      "width": 247,
+      "height": 247
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/overpass/overpass67.tif",
+      "width": 247,
+      "height": 247
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/overpass/overpass68.tif",
+      "width": 247,
+      "height": 247
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/overpass/overpass69.tif",
+      "width": 247,
+      "height": 247
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/overpass/overpass70.tif",
+      "width": 247,
+      "height": 247
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/overpass/overpass71.tif",
+      "width": 247,
+      "height": 247
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/parkinglot/parkinglot09.tif",
+      "width": 255,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/parkinglot/parkinglot20.tif",
+      "width": 256,
+      "height": 247
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/river/river30.tif",
+      "width": 256,
+      "height": 251
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/river/river83.tif",
+      "width": 256,
+      "height": 249
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/runway/runway61.tif",
+      "width": 254,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/runway/runway88.tif",
+      "width": 256,
+      "height": 254
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/sparseresidential/sparseresidential22.tif",
+      "width": 255,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/sparseresidential/sparseresidential45.tif",
+      "width": 242,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/sparseresidential/sparseresidential46.tif",
+      "width": 250,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/storagetanks/storagetanks60.tif",
+      "width": 256,
+      "height": 249
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/storagetanks/storagetanks62.tif",
+      "width": 254,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/storagetanks/storagetanks63.tif",
+      "width": 254,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/tenniscourt/tenniscourt14.tif",
+      "width": 247,
+      "height": 256
+    },
+    {
+      "relative_path": "data/raw/UCMerced_LandUse/Images/tenniscourt/tenniscourt36.tif",
+      "width": 255,
+      "height": 256
+    }
+  ],
+  "duplicate_groups": [
+    [
+      "data/raw/UCMerced_LandUse/Images/airplane/airplane01.tif",
+      "data/raw/UCMerced_LandUse/Images/airplane/airplane02.tif"
+    ]
+  ],
+  "duplicate_copies": 1,
+  "image_statistics": {
+    "mean_intensity": {
+      "mean": 123.3689479245035,
+      "std": 26.492389174928007,
+      "min": 21.789443969726562,
+      "max": 200.8515167236328,
+      "median": 125.07624053955078
+    },
+    "std_intensity": {
+      "mean": 41.91234096456683,
+      "std": 15.419179943240772,
+      "min": 5.071668168648643,
+      "max": 89.5234966090924,
+      "median": 40.41400597548278
+    },
+    "shannon_entropy": {
+      "mean": 6.860700559788355,
+      "std": 0.5600461274871793,
+      "min": 4.366948651340094,
+      "max": 7.880195243982952,
+      "median": 6.939034852561038
+    },
+    "edge_density": {
+      "mean": 0.13008725494244106,
+      "std": 0.07392254685305072,
+      "min": 0.0,
+      "max": 0.400604248046875,
+      "median": 0.12602996826171875
+    }
+  },
+  "min_intensity": 0,
+  "max_intensity": 255,
+  "pixel_count": 137549530,
+  "pixel_weighted_rgb_means": {
+    "red": 123.4743461718844,
+    "green": 124.95983925208614,
+    "blue": 114.8727769771369
+  },
+  "canny_thresholds": [
+    100,
+    200
+  ],
+  "entropy_base": 2,
+  "pilot": {
+    "seed": 42,
+    "per_class": 5,
+    "total": 105
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "evaluation_id": "independent_evaluation_v1",
+  "status": "complete",
+  "signature": "da55be24f90f1377d4b8ef0eea19202b87e9b7b2ad88fa27365c5cf5e141010f",
+  "selection_data": "105 pilot images only",
+  "known_noise_type_and_level": true,
+  "parameters_unchanged": true,
+  "random_seed": 42,
+  "repetition_index": 0,
+  "ssim": {
+    "channel_axis": -1,
+    "gaussian_weights": true,
+    "sigma": 1.5,
+    "win_size": 11,
+    "use_sample_covariance": false,
+    "K1": 0.01,
+    "K2": 0.03
+  },
+  "quality_scan": {
+    "resumed": 0,
+    "workers": 4,
+    "worker_peak_mib": {
+      "9372": 140.97265625,
+      "13200": 142.71484375,
+      "17892": 141.61328125,
+      "14312": 142.87890625
+    },
+    "first_20": {
+      "seconds": 16.544280400004936,
+      "estimated_quality_seconds": 1649.4647558804922
+    },
+    "completed": 1994,
+    "elapsed_seconds": 1248.673437599995,
+    "parent_peak_mib": 151.25,
+    "seconds": 1248.883056999999
+  },
+  "benchmark": {
+    "sessions": [
+      {
+        "id": 1,
+        "started_at": "2026-12-20T15:57:59.418061+03:00",
+        "environment": {
+          "operating_system": "Windows 10 (10.0.19045)",
+          "architecture": "AMD64",
+          "python_version": "3.12.10",
+          "cpu_model": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+          "logical_cpu_count": 16,
+          "physical_core_count": 8,
+          "ram_capacity_bytes": 17179869184,
+          "numpy_version": "2.5.5",
+          "opencv_version": "5.1.0",
+          "scikit_image_version": "0.26.0",
+          "opencv_threads": 1,
+          "use_opencl": false,
+          "warmup_runs": 3,
+          "timing_repetitions": 5,
+          "timer": "time.perf_counter_ns()",
+          "execution_date": "2026-12-20T15:57:59+03:00",
+          "search_pool_closed": true,
+          "benchmark_workers": 1,
+          "quality_workers": 4,
+          "opencv_threads_per_worker": 1
+        },
+        "warmups_by_parameter": {
+          "G009": 3,
+          "G001": 3,
+          "M001": 3,
+          "B038": 3,
+          "B086": 3,
+          "B089": 3,
+          "G002": 3,
+          "B093": 3,
+          "G008": 3,
+          "B098": 3,
+          "G015": 3,
+          "M002": 3,
+          "B078": 3,
+          "B106": 3,
+          "G022": 3,
+          "M003": 3,
+          "B110": 3,
+          "B056": 3,
+          "B001": 3,
+          "B028": 3,
+          "B112": 3,
+          "B084": 3,
+          "G016": 3,
+          "G023": 3
+        },
+        "resumed_images": 0,
+        "replayed_inputs": 0,
+        "warmup_calls": 72,
+        "images": 1994,
+        "seconds": 333.26847579999594,
+        "finished_at": "2026-12-20T16:03:32.688874+03:00"
+      }
+    ],
+    "signature": "da55be24f90f1377d4b8ef0eea19202b87e9b7b2ad88fa27365c5cf5e141010f",
+    "initial_warmups": 72,
+    "additional_warmups": 0
+  },
+  "counts": {
+    "images": 1994,
+    "classes": 21,
+    "noise_conditions": 19940,
+    "method_rows": 259220,
+    "filtered_method_rows": 239280,
+    "unique_quality": 147556,
+    "unique_filtered": 127616,
+    "condition_parameter_pairs": 64,
+    "filter_configurations": 24,
+    "timing_measurements": 638080
+  },
+  "benchmark_seconds": 333.26847579999594,
+  "family_position_range": [
+    664,
+    665
+  ],
+  "observations": {
+    "unique_any_loss": 27631,
+    "unique_both_degraded": 15953,
+    "unique_disagreements": 11678,
+    "method_any_loss": 40919,
+    "method_disagreements": 18954,
+    "balanced_evaluations": 59820,
+    "balanced_any_loss": 7546,
+    "balanced_both_degraded": 2463,
+    "balanced_disagreements": 5083,
+    "balanced_both_improved": 52274
+  },
+  "table_sizes": {
+    "evaluation_noise_level_summary": 130,
+    "evaluation_filter_summary": 26,
+    "evaluation_class_summary": 2730,
+    "evaluation_baseline_vs_optimized": 90,
+    "evaluation_negative_improvements": 27631,
+    "evaluation_metric_disagreement": 11678,
+    "evaluation_best_methods": 60,
+    "pilot_vs_evaluation": 90
+  },
+  "figures": [
+    "01_gaussian_evaluation_psnr.png",
+    "02_gaussian_evaluation_ssim.png",
+    "03_salt_pepper_evaluation_psnr.png",
+    "04_salt_pepper_evaluation_ssim.png",
+    "05_baseline_vs_balanced_gaussian.png",
+    "06_baseline_vs_balanced_salt_pepper.png",
+    "07_evaluation_processing_time.png",
+    "08_evaluation_quality_time_tradeoff.png",
+    "09_evaluation_improvement_rates.png",
+    "10_pilot_vs_evaluation.png",
+    "11_evaluation_metric_disagreement.png",
+    "12_evaluation_summary_table.png"
+  ],
+  "integrity_passed": true,
+  "errors": [],
+  "parent_peak_mib": 905.41015625,
+  "runner_seconds": 1625.7890841000044
+}

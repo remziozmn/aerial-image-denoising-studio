@@ -1,0 +1,780 @@
+{
+  "baseline_id": "baseline_v1",
+  "scope": "105 pilot images only",
+  "counts": {
+    "original_images": 105,
+    "classes": 21,
+    "noisy_images": 1050,
+    "noisy_evaluations": 1050,
+    "filtered_evaluations": 3150,
+    "quality_evaluations": 4200,
+    "timing_groups": 3150,
+    "timing_measurements": 15750,
+    "by_filter": {
+      "bilateral": {
+        "evaluations": 1050,
+        "timing_measurements": 5250
+      },
+      "gaussian": {
+        "evaluations": 1050,
+        "timing_measurements": 5250
+      },
+      "median": {
+        "evaluations": 1050,
+        "timing_measurements": 5250
+      }
+    },
+    "by_noise_type": {
+      "gaussian": {
+        "noisy_evaluations": 525,
+        "filtered_evaluations": 1575,
+        "quality_evaluations": 2100
+      },
+      "salt_pepper": {
+        "noisy_evaluations": 525,
+        "filtered_evaluations": 1575,
+        "quality_evaluations": 2100
+      }
+    },
+    "order_counts_by_level": [
+      {
+        "noise_type": "gaussian",
+        "noise_level": 5.0,
+        "method": "bilateral",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 5.0,
+        "method": "bilateral",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 5.0,
+        "method": "bilateral",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 5.0,
+        "method": "gaussian",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 5.0,
+        "method": "gaussian",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 5.0,
+        "method": "gaussian",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 5.0,
+        "method": "median",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 5.0,
+        "method": "median",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 5.0,
+        "method": "median",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 10.0,
+        "method": "bilateral",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 10.0,
+        "method": "bilateral",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 10.0,
+        "method": "bilateral",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 10.0,
+        "method": "gaussian",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 10.0,
+        "method": "gaussian",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 10.0,
+        "method": "gaussian",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 10.0,
+        "method": "median",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 10.0,
+        "method": "median",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 10.0,
+        "method": "median",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 20.0,
+        "method": "bilateral",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 20.0,
+        "method": "bilateral",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 20.0,
+        "method": "bilateral",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 20.0,
+        "method": "gaussian",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 20.0,
+        "method": "gaussian",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 20.0,
+        "method": "gaussian",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 20.0,
+        "method": "median",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 20.0,
+        "method": "median",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 20.0,
+        "method": "median",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 30.0,
+        "method": "bilateral",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 30.0,
+        "method": "bilateral",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 30.0,
+        "method": "bilateral",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 30.0,
+        "method": "gaussian",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 30.0,
+        "method": "gaussian",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 30.0,
+        "method": "gaussian",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 30.0,
+        "method": "median",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 30.0,
+        "method": "median",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 30.0,
+        "method": "median",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 50.0,
+        "method": "bilateral",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 50.0,
+        "method": "bilateral",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 50.0,
+        "method": "bilateral",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 50.0,
+        "method": "gaussian",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 50.0,
+        "method": "gaussian",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 50.0,
+        "method": "gaussian",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 50.0,
+        "method": "median",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 50.0,
+        "method": "median",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "gaussian",
+        "noise_level": 50.0,
+        "method": "median",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.01,
+        "method": "bilateral",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.01,
+        "method": "bilateral",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.01,
+        "method": "bilateral",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.01,
+        "method": "gaussian",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.01,
+        "method": "gaussian",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.01,
+        "method": "gaussian",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.01,
+        "method": "median",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.01,
+        "method": "median",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.01,
+        "method": "median",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.03,
+        "method": "bilateral",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.03,
+        "method": "bilateral",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.03,
+        "method": "bilateral",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.03,
+        "method": "gaussian",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.03,
+        "method": "gaussian",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.03,
+        "method": "gaussian",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.03,
+        "method": "median",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.03,
+        "method": "median",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.03,
+        "method": "median",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.05,
+        "method": "bilateral",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.05,
+        "method": "bilateral",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.05,
+        "method": "bilateral",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.05,
+        "method": "gaussian",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.05,
+        "method": "gaussian",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.05,
+        "method": "gaussian",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.05,
+        "method": "median",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.05,
+        "method": "median",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.05,
+        "method": "median",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.1,
+        "method": "bilateral",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.1,
+        "method": "bilateral",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.1,
+        "method": "bilateral",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.1,
+        "method": "gaussian",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.1,
+        "method": "gaussian",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.1,
+        "method": "gaussian",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.1,
+        "method": "median",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.1,
+        "method": "median",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.1,
+        "method": "median",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.2,
+        "method": "bilateral",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.2,
+        "method": "bilateral",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.2,
+        "method": "bilateral",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.2,
+        "method": "gaussian",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.2,
+        "method": "gaussian",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.2,
+        "method": "gaussian",
+        "order_position": 3,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.2,
+        "method": "median",
+        "order_position": 1,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.2,
+        "method": "median",
+        "order_position": 2,
+        "count": 35
+      },
+      {
+        "noise_type": "salt_pepper",
+        "noise_level": 0.2,
+        "method": "median",
+        "order_position": 3,
+        "count": 35
+      }
+    ],
+    "warmup_calls": 9
+  },
+  "checks": {
+    "warmups_by_filter": {
+      "gaussian": 3,
+      "median": 3,
+      "bilateral": 3
+    },
+    "psnr_opencv_matches": 4200,
+    "max_psnr_difference_db": 7.105427357601002e-15,
+    "experiment_seconds": 95.74505339999814
+  },
+  "cross_validation_stage5": true,
+  "change_tolerance": 1e-12,
+  "between_image_ddof": 1,
+  "within_timing_group_ddof": 0,
+  "rows": {
+    "pilot_noise_level_summary": 40,
+    "pilot_class_summary": 840,
+    "pilot_filter_summary": 6,
+    "pilot_negative_improvements": 913,
+    "pilot_metric_disagreement": 225,
+    "pilot_best_methods": 1060
+  },
+  "observations": {
+    "gaussian": {
+      "filtered_evaluations": 1575,
+      "psnr_degraded": 289,
+      "ssim_degraded": 215,
+      "any_degradation": 304,
+      "disagreements": 104,
+      "categories": {
+        "Both improved": 1271,
+        "Both degraded": 200,
+        "PSNR improved, SSIM degraded": 15,
+        "PSNR degraded, SSIM improved": 89,
+        "Unchanged or mixed with zero": 0
+      },
+      "best_psnr": {
+        "gaussian": 269,
+        "bilateral": 225,
+        "noisy": 28,
+        "median": 3
+      },
+      "best_ssim": {
+        "gaussian": 295,
+        "bilateral": 204,
+        "noisy": 26
+      },
+      "median_time_ms": {
+        "bilateral": 0.2995,
+        "gaussian": 0.0924,
+        "median": 0.0384
+      }
+    },
+    "salt_pepper": {
+      "filtered_evaluations": 1575,
+      "psnr_degraded": 492,
+      "ssim_degraded": 605,
+      "any_degradation": 609,
+      "disagreements": 121,
+      "categories": {
+        "Both improved": 966,
+        "Both degraded": 488,
+        "PSNR improved, SSIM degraded": 117,
+        "PSNR degraded, SSIM improved": 4,
+        "Unchanged or mixed with zero": 0
+      },
+      "best_psnr": {
+        "median": 515,
+        "noisy": 9,
+        "gaussian": 1
+      },
+      "best_ssim": {
+        "median": 499,
+        "noisy": 26
+      },
+      "median_time_ms": {
+        "bilateral": 0.2991,
+        "gaussian": 0.0926,
+        "median": 0.0384
+      }
+    }
+  },
+  "median_time_ms_by_filter": {
+    "bilateral": 0.2992,
+    "gaussian": 0.0925,
+    "median": 0.0384
+  },
+  "errors": [],
+  "figures": [
+    "01_gaussian_psnr_vs_sigma.png",
+    "02_gaussian_ssim_vs_sigma.png",
+    "03_salt_pepper_psnr_vs_density.png",
+    "04_salt_pepper_ssim_vs_density.png",
+    "05_gaussian_psnr_improvement.png",
+    "06_gaussian_ssim_improvement.png",
+    "07_salt_pepper_psnr_improvement.png",
+    "08_salt_pepper_ssim_improvement.png",
+    "09_processing_time_distribution.png",
+    "10_quality_time_tradeoff.png",
+    "11_filter_improvement_rates.png",
+    "12_metric_disagreement.png",
+    "13_gaussian_class_heatmap.png",
+    "14_salt_pepper_class_heatmap.png",
+    "15_baseline_summary.png"
+  ],
+  "total_seconds": 105.91756639999949,
+  "status": "complete"
+}

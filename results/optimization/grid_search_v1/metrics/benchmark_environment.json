@@ -1,0 +1,22 @@
+{
+  "operating_system": "Windows 10 (10.0.19045)",
+  "architecture": "AMD64",
+  "python_version": "3.12.10",
+  "cpu_model": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+  "logical_cpu_count": 16,
+  "physical_core_count": 8,
+  "ram_capacity_bytes": 17179869184,
+  "numpy_version": "2.5.5",
+  "opencv_version": "5.1.0",
+  "scikit_image_version": "0.26.0",
+  "opencv_threads": 1,
+  "use_opencl": false,
+  "warmup_runs": 3,
+  "timing_repetitions": 5,
+  "timer": "time.perf_counter_ns()",
+  "execution_date": "2026-12-20T14:54:53+03:00",
+  "search_workers": 4,
+  "opencv_threads_per_worker": 1,
+  "benchmark_workers": 1,
+  "search_pool_closed": true
+}

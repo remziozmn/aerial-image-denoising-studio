@@ -1,0 +1,28 @@
+{
+  "expected_rows": 40,
+  "stage5_rows": 40,
+  "pilot_rows": 40,
+  "matched_rows": 40,
+  "absolute_tolerance": 1e-10,
+  "relative_tolerance": 0,
+  "max_absolute_differences": {
+    "mse": 0.0,
+    "psnr_db": 0.0,
+    "ssim": 0.0,
+    "delta_psnr_db": 0.0,
+    "delta_ssim": 0.0,
+    "mse_reduction": 0.0,
+    "mse_reduction_percent": 0.0
+  },
+  "exact_fields": [
+    "image_id",
+    "noise_type",
+    "noise_level",
+    "method",
+    "seed",
+    "filter_parameters"
+  ],
+  "times_compared": false,
+  "errors": [],
+  "passed": true
+}
